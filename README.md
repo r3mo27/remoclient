@@ -2,6 +2,8 @@
 
 Un cliente de escritorio para Habbo, para Windows, hecho a nuestro gusto.
 
+No es oficial: pueden banearte por usarlo. Mejor con una cuenta secundaria.
+
 ## Descargar
 
 1. Baja `RemoClient.zip` de la [última versión](https://github.com/r3mo27/remoclient/releases/latest).
